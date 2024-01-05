@@ -10,3 +10,7 @@ This is a summary of the code analysis conducted by instrumenting the [ActiveObe
 - 80 procedures have the EXCLUSIVE attribute in a nested block, not on the procedure or module body level; there is no nested block without an EXCLUSIVE attribute; 32 of the 80 procedures are in an ACTIVE module body.
 - Only one procedure has more than one EXCLUSIVE block: WMWindowManager.DoubleBufferWindow.Draw.
 - There are 419 passive OBJECTs with no EXCLUSIVE block, 135 passive OBJECTs with one or more EXCLUSIVE blocks, 21 ACTIVE OBJECTs with no EXCLUSIVE block, and 41 ACTIVE OBJECTs with one or more EXCLUSIVE blocks.
+
+More observations:
+- DEFINITIONs are a specified feature of ActiveOberon, but never used in the code.
+- Two syntax errors have a very high probability: unnecessary semicolon after `OBJECT(basetype)`, and a missing semicolon at the last item of a DeclSeq in an ObjectType, usually if no procedures are declared.
