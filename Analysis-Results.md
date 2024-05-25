@@ -1,6 +1,6 @@
 This is a summary of the code analysis conducted by instrumenting the [ActiveOberon parser/code model](https://github.com/rochus-keller/ActiveOberon/).
 
-- The latest Current release of the AOS/Bluebottle system consists of 635 modules/source files.
+- The latest Current release of the AOS/Bluebottle system consists of 354 kSLOC in 635 modules/source files.
 - There are 735 OBJECT declarations concentrated in 222 modules; therefore the majority of modules (413) has no OBJECT declarations. These are the 11 modules with the most OBJECT declarations: ModuleParser (32), XML (28), WebStd (26), PCB (21), WebAccounts (14), CSS2 (13), XMLComponents (12), AosFATFiles (11), WMWindowManager (10), PCARMRegisters (10), AosTV (10), and AosTexts (10).
 - Of the 735 OBJECT declarations, 660 are passive and only 75 are ACTIVE; the latter are concentrated in 56 modules. These are the 6 modules with the most ACTIVE OBJECT declarations: AosTestServer (4), WMTCPTracker (3), TFTPServer (3), EnsoniqSound (3), AosVNCServer (3), and AosTV (3).
 - 619 of the 735 OBJECT declarations include one or more procedures; therefore there are 116 OBJECT declarations without procedures.
