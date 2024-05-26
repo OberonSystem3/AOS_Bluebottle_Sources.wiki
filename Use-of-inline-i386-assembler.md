@@ -150,4 +150,4 @@ Inline assembler (i.e. CODE END procedure bodies) are found at the following mod
 * Sys/AosS3Aurora64.Mod" 81
 * Sys/AosS3Aurora64.Mod" 123
 
-(151 positions)
+(149 places)
